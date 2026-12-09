@@ -4,33 +4,33 @@ I built the four products below!:
 
 <table>
 <tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <a href="https://www.cents-security.com"><img src="assets/cents.png" alt="Cents Security home page"></a>
 <h3><a href="https://www.cents-security.com">Cents Security</a></h3>
-Website checker for small businesses. It includes 170+ checks for security, search, SEO, and privacy issues, and explains what each costs and how to fix it.
+Website checker for small businesses. It runs 170+ checks for security, SEO and privacy, with the cost and fix for each.
 <br><br>
 <sub>Next.js · TypeScript · Redis</sub>
 </td>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <a href="https://jlocate.com"><img src="assets/jlocate.png" alt="JLocate home page"></a>
 <h3><a href="https://jlocate.com">JLocate</a></h3>
-UK tech jobs for international students and graduates. JLocate checks each employer against many sources and each salary against the Skilled Worker rules.
+UK tech jobs for international students and graduates, each checked against the Skilled Worker visa rules.
 <br><br>
 <sub>React · Vite · Payload CMS · PostgreSQL</sub>
 </td>
-<td width="33%" valign="top">
+</tr>
+<tr>
+<td width="50%" valign="top">
 <a href="https://wlpchat.club"><img src="assets/wlp.png" alt="WLP Chat home page"></a>
 <h3><a href="https://wlpchat.club">WLP Chat</a></h3>
-Invite-only messenger for organisations that need privacy. It offers basic messenger features and high-level encryption, running on multiple platforms.
+Invite-only messenger for organisations that need privacy, with each one's own branded app on web and phone.
 <br><br>
 <sub>Astro · React Native · Expo</sub>
 </td>
-</tr>
-<tr>
-<td width="33%" valign="top">
+<td width="50%" valign="top">
 <a href="https://fixture-demo.vercel.app"><img src="assets/fixture.png" alt="Fixture home page"></a>
 <h3><a href="https://fixture-demo.vercel.app">Fixture</a></h3>
-Booking marketplace for home services in Birmingham. I built it as a client project, and it is now online as a read-only demo.
+Home-services booking marketplace for Birmingham, built as a client project and now online as a read-only demo.
 <br><br>
 <sub>Next.js · SQLite · Stripe Connect</sub>
 </td>
