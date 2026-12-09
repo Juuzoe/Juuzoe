@@ -1,6 +1,6 @@
 Founder and software engineer at [Valten Studio](https://valtenstudio.com/en-gb), a web studio for owner-led businesses.
 
-I built the three products below!:
+I built the four products below!:
 
 <table>
 <tr>
@@ -24,6 +24,15 @@ UK tech jobs for international students and graduates. JLocate checks each emplo
 Invite-only messenger for organisations that need privacy. It offers basic messenger features and high-level encryption, running on multiple platforms.
 <br><br>
 <sub>Astro · React Native · Expo</sub>
+</td>
+</tr>
+<tr>
+<td width="33%" valign="top">
+<a href="https://fixture-demo.vercel.app"><img src="assets/fixture.png" alt="Fixture home page"></a>
+<h3><a href="https://fixture-demo.vercel.app">Fixture</a></h3>
+Booking marketplace for home services in Birmingham. I built it as a client project, and it is now online as a read-only demo.
+<br><br>
+<sub>Next.js · SQLite · Stripe Connect</sub>
 </td>
 </tr>
 </table>
